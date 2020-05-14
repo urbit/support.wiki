@@ -1,0 +1,10 @@
+A common way to use Urbit is to access your ship (and the Urbit web interface) through DNS, by typing `sampel-palnet.arvo.network` into your browser's  The guide to doing so be found [here](https://urbit.org/using/operations/using-your-ship/).
+
+If, after following that guide, cannot access your ship via DNS, it may because your ship isn't running on port 80. To see what's using port 80, run `sudo lsof -i:80` in your terminal. If these processes aren't essential end them with a command like `kill <pid>`. 
+
+Then, bind your Urbit binary to port 80. How you do this depends on your operating system. For Linux, use `setcap`. On Ubuntu, the command would be:
+
+```
+sudo apt-get install libcap2-bin
+sudo setcap 'cap_net_bind_service=+ep' /path/to/urbit
+```
