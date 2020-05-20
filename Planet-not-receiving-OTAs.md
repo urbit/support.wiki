@@ -1,0 +1,29 @@
+**Problem**
+
+A planet is not receiving OTAs.
+
+**Solution**
+
+First, try this sequence of commands in the Dojo, entered individually.
+
+```
+|wipe-ford 100
+|keep-ford 1 1
+|keep-ford 2.048 64
+:goad %force
+```
+
+If that doesn't work, try to sync from another star. Enter these commands into the Dojo individually.
+
+```
+|unsync %base ~litzod %kids
+|cancel
+```
+
+(run |cancel repeatedly until cue-length=0)
+
+```
+|sync %base ~marzod %kids)
+```
+
+After the last command is run, it should say that the sync is activated/beginning, and then download everything, which could take a little while, and then the merge should succeed. After this, running `+trouble` will give you a base-hash ending in 65gau.
