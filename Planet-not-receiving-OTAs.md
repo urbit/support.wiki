@@ -1,6 +1,6 @@
 **Problem**
 
-A planet is not receiving OTAs.
+A planet is not receiving OTAs, and subscriptions are failing.
 
 **Solution**
 
