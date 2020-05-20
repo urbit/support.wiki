@@ -20,10 +20,10 @@ If that doesn't work, try to sync from another star. Enter these commands into t
 |cancel
 ```
 
-(run |cancel repeatedly until cue-length=0)
+Run `|cancel` repeatedly until cue-length=0. Then:
 
 ```
 |sync %base ~marzod %kids)
 ```
 
-After the last command is run, it should say that the sync is activated/beginning, and then download everything, which could take a little while, and then the merge should succeed. After this, running `+trouble` will give you a base-hash ending in 65gau.
+After the last command is run, it should say that the sync is activated/beginning, and then download everything, which could take a little while, and then the merge should succeed. After this, running `+trouble` will give you a base-hash ending in `65gau`.
