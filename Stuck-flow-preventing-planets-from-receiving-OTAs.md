@@ -4,6 +4,8 @@ A planet is not receiving OTAs, and subscriptions are failing.
 
 **Solution**
 
+(As general practice, to check if you have the proper OTAs, use `+trouble`, and compare it the latest post on the [urbit-dev](https://groups.google.com/a/urbit.org/forum/#!forum/dev) mailing list. 
+
 First, try this sequence of commands in the Dojo, entered individually.
 
 ```
