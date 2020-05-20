@@ -1,0 +1,1 @@
+When creating a new planet or breaching an old one using Bridge, an Ethereum transaction must be made that requires a tiny amount of ETH to be performed. This ETH is supplied automatically by Tlon and is typically done in less than five minutes, but sometimes the transaction will hang for much longer. In this scenario we recommend trying again later.
