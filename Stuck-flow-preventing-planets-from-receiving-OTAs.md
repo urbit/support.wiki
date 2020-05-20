@@ -6,7 +6,7 @@ A planet is not receiving OTAs, and subscriptions are failing.
 
 (As general practice, to check if you have the proper OTAs, use `+trouble`, and compare the hash to the latest post on the [urbit-dev](https://groups.google.com/a/urbit.org/forum/#!forum/dev) group.)
 
-**1. **
+**1.**
 
 First, try this sequence of commands in the Dojo, entered individually.
 
@@ -17,7 +17,7 @@ First, try this sequence of commands in the Dojo, entered individually.
 :goad %force
 ```
 
-**2. **
+**2.**
 
 If the above does not work, perform a [personal breach](https://urbit.org/docs/tutorials/ship-troubleshooting/#personal-breach).
 
