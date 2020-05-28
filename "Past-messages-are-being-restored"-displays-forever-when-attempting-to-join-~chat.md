@@ -1,0 +1,1 @@
+This may happen when attempting to join a channel using the wrong address, e.g. `~dopzod/urbit-help` instead of `~/~dopzod/urbit-help`. Make sure that the channel name is spelled correctly, in particular the leading `~/`.
