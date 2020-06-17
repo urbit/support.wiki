@@ -1,0 +1,1 @@
+The `|cancel %desk` command clears an item off the `clay` queue for that specific desk. Useful if something seems stuck. It'll print the remaining queue size when you run it. `|cancel %force` force-clears all queues. `cancel`ing to `0` often helps troubleshoot connectivity issues.
