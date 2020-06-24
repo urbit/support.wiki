@@ -1,0 +1,1 @@
+`|ames-verb` prints all ames activity. It's a useful general tool for diagnosing connectivity problems. [|ames-sift](../ames-sift) is a sister tool that's useful for narrowing messages down. 
