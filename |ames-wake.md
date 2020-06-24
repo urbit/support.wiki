@@ -1,0 +1,1 @@
+`|ames-wake` restarts the retry timer for any active ames flows which don't have a timer set. This should no longer be needed since a bug fixed what it was meant to address, but it's safe to run at any time, and it will let you if it fixed anything by printing the list of ships that it list that it fixed the problem for.
