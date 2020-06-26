@@ -1,0 +1,1 @@
+The `arvo: replacement event (for %hear) failed` message happens after a breach. It indicates that your keys are propagating through the network; it should slow down and eventually stop as this process completes.
