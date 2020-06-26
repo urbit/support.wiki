@@ -8,3 +8,5 @@ If that still doesn't work, close your Urbit process and then bind your Urbit bi
 sudo apt-get install libcap2-bin
 sudo setcap 'cap_net_bind_service=+ep' /path/to/urbit
 ```
+
+If this still fails, it likely means that your ISP is blocking port 80. You either need to find a way around this block (such as calling your ISP) or access landscape directly by typing your ship's IP address into your browser.
