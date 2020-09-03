@@ -11,5 +11,11 @@ If you do not get a hi successful message back, you are unable to communicate wi
 If you are able to talk to your sponsor, you may try to kick off a manual merge in order to jump start your ota.
 
 ```
-|merge %base (sein:title our now our) %kids
+|merge %home (sein:title our now our) %kids
+```
+
+Or if you already have Ford Fusion
+
+```
+|ota (sein:title our now our) %kids
 ```
