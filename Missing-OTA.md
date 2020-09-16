@@ -25,7 +25,7 @@ You can check the progress of your OTA by turning on Ames debug messages.
 ```
 |ames-verb %rcv
 ```
-will turn on printing of all received Ames packets.
+will turn on pretty printing of all received Ames packets.
 ```
 |ames-sift (sein:title our now our)
 ```
