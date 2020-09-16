@@ -19,3 +19,14 @@ Or if you already have Ford Fusion
 ```
 |ota (sein:title our now our) %kids
 ```
+
+You can check the progress of your OTA by turning on Ames debug messages.
+
+```
+|ames-verb %rcv
+```
+will turn on printing of all received Ames packets.
+```
+|ames-sift (sein:title our now our)
+```
+will filter the output to only display messages received from your sponsor. While an OTA is in progress, you ought to be receiving numerous packets per second. If this ceases for a length of time, your sponsor may be down or you may have a [stuck flow](https://github.com/urbit/support/wiki/Stuck-flow-preventing-planets-from-receiving-OTAs).
