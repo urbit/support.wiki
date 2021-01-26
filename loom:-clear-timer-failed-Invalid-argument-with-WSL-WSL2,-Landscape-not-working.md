@@ -8,6 +8,7 @@ This is an error specific to WSL (which does not work with Urbit), but can still
 
 To fix this, run the following in a Windows console:
 `wsl --list --verbose` to discover the exact name of your distro to use in the next command
+
 `wsl --set-version <Distro> 2`
 
 And to avoid distros being created with the wrong version in the future:
